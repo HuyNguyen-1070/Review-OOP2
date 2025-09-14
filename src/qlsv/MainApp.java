@@ -46,9 +46,9 @@ public class MainApp {
 
                     if (SVVerify.validate(sv)) {
                         dao.addSinhVien(sv);
-                        System.out.println("✅ Thêm thành công!");
+                        System.out.println("Thêm thành công!");
                     } else {
-                        System.out.println("❌ Thêm thất bại do dữ liệu không hợp lệ!");
+                        System.out.println("Thêm thất bại do dữ liệu không hợp lệ!");
                     }
                 }
 
@@ -70,9 +70,9 @@ public class MainApp {
 
                     if (SVVerify.validate(sv)) {
                         dao.updateSinhVien(sv);
-                        System.out.println("✅ Cập nhật thành công!");
+                        System.out.println("Cập nhật thành công!");
                     } else {
-                        System.out.println("❌ Cập nhật thất bại do dữ liệu không hợp lệ!");
+                        System.out.println("Cập nhật thất bại do dữ liệu không hợp lệ!");
                     }
                 }
 
@@ -80,9 +80,9 @@ public class MainApp {
                     System.out.print("Nhập MSV cần xóa: ");
                     String msv = sc.nextLine();
                     if (dao.deleteSinhVien(msv)) {
-                        System.out.println("✅ Đã xóa!");
+                        System.out.println("Đã xóa!");
                     } else {
-                        System.out.println("❌ Không tìm thấy sinh viên để xóa!");
+                        System.out.println("Không tìm thấy sinh viên để xóa!");
                     }
                 }
 
